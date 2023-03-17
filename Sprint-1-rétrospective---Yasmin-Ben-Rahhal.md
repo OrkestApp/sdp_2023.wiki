@@ -2,8 +2,8 @@
 
 ### Continue Doing:
 * I think I did a good separation of my tasks into submodules, allowing me to focus on one task at a time and ensure that something is mergeable
-* I think I manages to implement a good version of the MVVM pattern along with good coding practices 
-* As a scrum master I think I did a good job understanding the tasks of each member along with their problems and trying to redirect them to members who faced the same problem.
+* I think I managed to implement a good version of the MVVM pattern along with good coding practices with respect to refactoring, documentation, testing and asynchrony
+* As a scrum master I think I did a good job understanding the tasks of each member along with their problems and trying to redirect them to members who faced the same problem
 * As a scrum master, I think I made sure to inform the other team members of impacting design choices along with bug fixes that they might encounter as soon as possible
 
 ### Stop Doing
