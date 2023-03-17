@@ -6,8 +6,8 @@ Start doing:
 * Talk down with every team member about the exact things they will need to achieve their tasks. In order to avoid dependancies between each team member's work or make sure to find a way to work simultaneously.
 
 Stop doing:
-* I did a really bad division of tasks. I didn't separate the UI task (which took me quite a lot of time since it's my first time coding one) from the database fetching for example. So I had spent a lot of time doing multiple things for only one task and one branch.
-* Take into account the test writing in my estimated time
+* I did a really bad division of tasks. I didn't separate the UI task (which took me quite a lot of time since it's my first time coding one) from the database fetching for example. So I had spent a lot of time doing multiple things for only one task and in a single branch.
+* Take into account the test writing in my estimated time.
 
 Continue doing: 
 * Start working as early as possible.
