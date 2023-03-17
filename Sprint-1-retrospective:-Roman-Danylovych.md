@@ -1,6 +1,6 @@
 What I did well and would keep on doing:
 - I actually managed to estimate my time quite accurately for some tasks (when I was doing the estimation I didn't take testing into account)
-- 
+- A reasonable effort was provided to modularize and comment the code which I think is good
 
 What I'd change:
 
