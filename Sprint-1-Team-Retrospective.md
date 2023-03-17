@@ -12,3 +12,5 @@
 * Take smaller tasks that are easily mergeable into sub-modules
 * Don't underestimate the testing time
 * Keep a wiki to log our design choices, commands and bug fixes that we will need to use later or might be useful to other team members
+* Choose a merging date and stick to that deadline
+* Better communicate our availabilities/how much time a meeting is expected to take
