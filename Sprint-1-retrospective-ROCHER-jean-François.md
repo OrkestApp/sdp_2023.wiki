@@ -7,3 +7,5 @@ Start Doing: I think that I need to read better the documentation of the method 
 Continue doing: I think I really put an effort to have a maintainable code that implements the team MVVM pattern, and follow the best practices, encapsulation, documentation, deal with asynchronous call with futures etc. And I will continue that
 
 Stop doing: Relaunch my tests after a fail with few minor changes on the CI and not try to reproduce the CI bug on my local machine 
+
+Mainly help Sara with the asynchronous call of the database to actualize the UI 
