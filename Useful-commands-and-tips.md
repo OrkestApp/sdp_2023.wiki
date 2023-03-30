@@ -2,5 +2,5 @@
 > firebase emulators:start --only firestore
 
 - Run all the tests and test the project build
-> ./gradlew ConnectCheck
+> ./gradlew connectedCheck
 
