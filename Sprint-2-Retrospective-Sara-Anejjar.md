@@ -12,6 +12,7 @@
 ### Start doing
 * Write more comments in my code.
 * Devote one branch to each task.
+* Test my code not only using my tests but while launching and navigating the app.
 
 ### Assistance provided
 * Corrected a bug in the AuthActivity to make the initial code work in Jean-François's branch
