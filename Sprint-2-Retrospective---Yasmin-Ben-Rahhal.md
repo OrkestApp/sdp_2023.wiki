@@ -20,8 +20,9 @@
 
 ## Assistance Received
 
-* Help on how to make the posts slide on the UI from @Zermelo: Use LazyColumns
+* Assist on how to make the posts slide on the UI from @Zermelo: Use LazyColumns
 
 ## Assistance Provided
 
-* Helped 
+* Assisted Evgueni to launch the intent from the sign out, and tried assisting him in the debug for the query of the e-mails on the database, unsuccessfully
+* Assisted, at merge, the debug of the update of the user profile buttons depending on the state of user 
