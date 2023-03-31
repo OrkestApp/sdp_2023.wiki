@@ -12,3 +12,7 @@
 ### Start doing
 * Write more comments in my code.
 * Devote one branch to each task.
+
+### Assistance provided
+* Corrected a bug in the AuthActivity to make the initial code work in Jean-François's branch
+* Assisted at merge debugging
