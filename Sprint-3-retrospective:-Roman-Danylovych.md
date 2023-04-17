@@ -2,7 +2,7 @@ Once again, the vicious cycle repeats itself.
 As a wise man once said: "never underestimate the time it takes to write and debug tests"
 
 **STOP DOING:**
-- Again and again. Stop underestimating writing tests. They takes 3x more times to write and debug than the code itself and this should be taken into account when choosing tasks for the sprint.
+- Again and again. Stop underestimating writing tests. They takes 3x more times to write and debug than the code itself and this should be taken into account when choosing tasks for the sprint. Especially when your task is something you are not familiar with.
 
 **CONTINUE DOING:**
 - Asked the team more questions instead of trying to do everything on my own. This concerns especially tests where Yasmin who worked on a task similar to mine before could directly assist with her experience in working with and testing the interactions with the database which was something I didn't work with until now. 
