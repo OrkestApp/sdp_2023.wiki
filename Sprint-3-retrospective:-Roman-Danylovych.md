@@ -10,4 +10,5 @@ Had I been working on it myself, I wouldn't have finished until next year.
 - Take a step back to brainstorm on a higher level instead of directly focusing on the code. Imagine how everything should launch and work when playing with the app. It sounds banal, but I have a tendency of wanting to go fast and start to code without having the big image of the task at hand, but I realise that taking 15min to think everything through before writing code can save you a few hours of suffering.
 
 **START DOING:**
-- 
+- Modularize the code more
+- Start working on sprint tasks the days right after defining them
