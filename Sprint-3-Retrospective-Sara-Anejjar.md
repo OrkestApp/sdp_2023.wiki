@@ -9,4 +9,4 @@
 
 ### Start doing
 * Focus only on one task at a time.
-* Modularize my code more
+* Modularize my code more.
