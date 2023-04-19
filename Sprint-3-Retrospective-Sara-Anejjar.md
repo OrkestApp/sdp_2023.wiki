@@ -11,4 +11,4 @@
 ### Start doing
 * Focus only on one task at a time.
 * Modularize my code more.
-* Making sure everyone sees the message in group.
+* Making sure everyone sees the messages in group.
