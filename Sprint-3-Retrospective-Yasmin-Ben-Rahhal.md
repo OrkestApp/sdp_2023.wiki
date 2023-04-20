@@ -9,6 +9,7 @@
 * Participate actively in meetings and help others find solutions when I am able to do so
 * Take review comments into account and make necessary modifications regarding them
 * Review thoroughly my teammates' code by running it locally and understanding the architecture
+* Work on my tasks in parallel when possible, I tested working on other tasks when blocked in one and found my productivity to be better compared to when I would just work on one tasks after the other
 
 # Start Doing
 
