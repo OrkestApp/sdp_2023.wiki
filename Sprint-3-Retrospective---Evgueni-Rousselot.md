@@ -1,19 +1,19 @@
-##Stop doing
+### **Stop doing**
 
-Do big commits with an ambiguous message.
+- Do big commits with an ambiguous message.
 
-Continue doing
+### **Continue doing**
 
-Good estimation of my tasks.
-Good collaboration with my teammates.
-Good use of the official documentation.
-Good documentation for the other teammates.
+- Good estimation of my tasks.
+- Good collaboration with my teammates.
+- Good use of the official documentation.
+- Good documentation for the other teammates.
 
-Start doing
+### **Start doing**
 
-Strait think of how to refactor my code.
+- Strait think of how to refactor my code.
 
-Assistance provided
+### **Assistance provided**
 
-Corrected bugs for Debugged follow functionality to make Sara's code work
-Assisted at the merge debugging session
+- Corrected bugs for Debugged follow functionality to make Sara's code work
+- Assisted at the merge debugging session
