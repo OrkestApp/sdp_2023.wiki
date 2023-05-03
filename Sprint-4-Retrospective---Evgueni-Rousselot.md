@@ -1,6 +1,6 @@
 ### Stop doing
 
-I submitted codes that contained little bugs and had to later do a new pull request to fix them, although I tested them and was approved by my other teammates. As our code is getting bigger and bigger some unintended consequences might occur so we need to be even more careful. 
+I submitted codes that contained little bugs and had to later do a new pull request to fix them, although I tested them and was approved by my other teammates. As our code is getting bigger some unintended consequences might occur so we need to be even more careful. 
 
 ### Continue doing
 
@@ -13,7 +13,7 @@ Improvement -> my commits are better and show the detailed approached that I use
 
 ### Start doing
 
-Find corner situations to find bugs as quickly as possible and for next sprint, to improve the testing of ui components related to our db. Even if it's hard to test them we need improve our code coverage.
+Find corner situations to find bugs as quickly as possible and for next sprint, to improve the testing of ui components related to our db. Even if it's hard to test them we need to improve our code coverage.
 
 ### Assistance provided
 
