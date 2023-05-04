@@ -9,5 +9,6 @@ Furthermore, as this sprint showed I wasn't capable of dividing my firebase stor
 
 **Continue doing**
 
-- Start working on the tasks ASAP (the week-end after assigning tasks)
-- Not hesitate to ask questions in the groupchat 
+- Start working on the tasks ASAP (the week-end after assigning tasks).
+- Not hesitate to ask questions in the groupchat.
+- Understand when to stop working on a task even if it's not finished and that not having a final working result is frustrating. It's easy to start spending plenty of hours more to try and finish it which can negatively impact performance in other courses.
