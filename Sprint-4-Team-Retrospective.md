@@ -1,6 +1,6 @@
 **Stop doing**
 
-- Nothing in particular to point out. In general, the team adapted well to the format of sprints and members cooperate well between each other.
+- Nothing in particular to point out. In general, the team adapted well to the format of sprints and members cooperate well with each other.
 
 **Start doing**
 
