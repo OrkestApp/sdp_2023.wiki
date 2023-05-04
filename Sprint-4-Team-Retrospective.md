@@ -4,7 +4,7 @@
 
 **Start doing**
 
-- Working sessions. Our last two sprint meetings turned into working sessions and I found that it was very useful to have teammates interact and help each other out.
+- Working sessions. Our last two sprint meetings turned into working sessions and I found that it was very useful to have teammates interact and help each other out. It could be useful to formalize a working session at a specific time (if achievable depending on schedules).
 
 **Continue doing**
 
