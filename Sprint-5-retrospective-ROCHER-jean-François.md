@@ -1,4 +1,4 @@
-This sprint I was the scrum master, and, as my peers before me, I think I did a great job. I made a lots of efforts to follow the advice that were given in the last team retrospective and to start doing what I tough was the best for the team. 
+This sprint I was the scrum master, and, as my peers before me, I think I did a great job. I made a lots of efforts to follow the advises that were given in the last team retrospective and to start doing what I tough was the best for the team. 
 ### Stop doing
 * Stop saying that i will add comments later and do them as i code , it is very painfull to comment everything afterwards.
 
