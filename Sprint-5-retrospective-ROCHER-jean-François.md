@@ -9,6 +9,6 @@ This sprint I was the scrum master, and, as my peers before me, I think I did a 
 
 
 ### Start doing
-* Be more present in person to work with the team 
+* Be more present in person and participate more when other team members wants to meet for working session 
 
 As a scrum master, I helped every single member of the team, took care of the merging and the CI, also the task schedule
