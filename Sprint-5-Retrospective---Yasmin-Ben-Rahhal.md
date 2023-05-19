@@ -7,6 +7,7 @@
 * Think of the design architecture before coding in a pen and pencil manner => really sped up the Bluetooth implementation
 * Dividing my tasks into small subtasks
 * Understand the work of my teammates to combine it together smoothly
+* Abstract and separate the code architecture with interfaces and packages => really helped reading, implementing and reasoning
 
 # Start Doing
 * Don't post-pone testing to the end of the task and try doing it along the way with the addition of the functionality
