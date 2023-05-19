@@ -4,7 +4,7 @@
 
 **Start doing**
 
-- This sprint I realized that it was really useful to have meeting/ working sessions with small groups inside the team working on the same features. We did this for the first time naturally and I believe that it can really improve the productivity of the team. Indeed as for scrum meeting, it is also a waste of time during other meetings for people working on different part of the app to be involved in too much technical details with each other. 
+- This sprint I realized that it was really useful to have meeting/ working sessions with small groups inside the team working on the same features. We did this for the first time naturally and I believe that it can really improve the productivity of the team. Indeed as for scrum meetings, it is also a waste of time during other meetings for people working on different part of the app to be involved in too much technical details with each other. 
 
 **Continue doing**
 - Working sessions
