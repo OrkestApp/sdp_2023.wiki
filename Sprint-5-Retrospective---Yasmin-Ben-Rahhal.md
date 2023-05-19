@@ -1,0 +1,20 @@
+# Stop Doing
+* Spend too much time on details that are not the top priority for now
+* Spend too much time wondering about what's the most optimal way of coding instead of actually coding it and then rethinking it
+* Being stubborn on bugs and don't hesitate to ask for help when stuck
+
+# Continue Doing
+* Think of the design architecture before coding in a pen and pencil manner => really sped up the Bluetooth implementation
+* Dividing my tasks into small subtasks
+* Understand the work of my teammates to combine it together smoothly
+
+# Start Doing
+* Don't post-pone testing to the end of the task and try doing it along the way with the addition of the functionality
+
+# Assistance Received 
+* Emile Hreich helped with the bug fix in testing the Bluetooth connection: thread.interrupt() is not the correct way to stop and cancel a thread, as advised, I used a boolean that stops the loop in the run function and then we call interrupt to garbage collect it.
+
+# Assistance Provided
+* Helped at the merge meeting
+* Helped Evgueni debug some of his tests improving the coverage
+
