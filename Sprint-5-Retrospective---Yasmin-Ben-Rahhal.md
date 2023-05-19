@@ -11,6 +11,7 @@
 
 # Start Doing
 * Don't post-pone testing to the end of the task and try doing it along the way with the addition of the functionality
+* Communicate more with teammates working on similar features in order not to overlap on our mutual work or, on the contrary, leave a part untouched thinking it was under the responsibility of the other.
 
 # Assistance Received 
 * Emile Hreich helped with the bug fix in testing the Bluetooth connection: thread.interrupt() is not the correct way to stop and cancel a thread, as advised, I used a boolean that stops the loop in the run function and then we call interrupt to garbage collect it.
