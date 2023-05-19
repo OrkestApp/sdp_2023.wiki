@@ -9,3 +9,6 @@
 
 ### Start doing
 * Check all the alternatives available for a specific implementation and make some research to choose which one to work with instead of taking the first one that I encounter.
+
+### Assistance provided
+* Helped to merge all the branches and debug when necessary.
