@@ -1,4 +1,4 @@
-This sprint the main goals were to focus on augmenting the code coverage to 80% and finish the caching/offline features of the app. For the code coverage we reached 78% and apart to the edit profile all caching/offline is done. Due to having only one week and with some of the teammates particularly busy this week that is why all tasks couldn't be finished.
+This sprint the main goals were to focus on augmenting the code coverage to 80% and finish the caching/offline features of the app. For the code coverage we reached 80% and finished all caching parts that were mentioned in our second team review.
 
 # Stop doing #
 
