@@ -2,7 +2,7 @@ This sprint the main goals were to focus on augmenting the code coverage to 80% 
 
 # Stop doing #
 
-Apart from having only one week and not being able to finish all that we have hoped for, I really do not having anything to point out.
+Apart from having only one week and not being able to finish all that we have hoped for, I really do not have anything to point out.
 
 # Start doing #
 
